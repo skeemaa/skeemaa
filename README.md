@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Nima
 
-<!--
-**skeemaa/skeemaa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an electrical and computer engineer transitioning into applied
+machine learning, edge AI, and autonomous systems.
 
-Here are some ideas to get you started:
+## Current focus
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Python software engineering
+- PyTorch and applied machine learning
+- Edge deployment and ML validation
+- Sensor processing and fault diagnosis
+
+## Background
+
+I have 5+ years of experience developing and validating aerospace and
+defense hardware and automated test systems.
+
+## Current project
+
+- Sensor Toolkit: A tested Python package for processing engineering
+  sensor data
