@@ -17,5 +17,4 @@ defense hardware and automated test systems.
 
 ## Current project
 
-- Sensor Toolkit: A tested Python package for processing engineering
-  sensor data
+- Causal Transformer: Building a character-level, decoder-only transformer from scratch with PyTorch, implementing causal attention explicitly to develop a deeper understanding of language models. Includes data preparation, tokenization, batching, model configuration, and learned embeddings, with GitHub Actions CI.
